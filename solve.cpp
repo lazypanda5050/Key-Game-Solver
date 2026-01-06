@@ -86,7 +86,7 @@ int main(){
         cout << endl;
     }*/
 
-    cout << "Moves are in the format row, col. For example, 1 3 means click the cell in row 1 column 3\n"
+    cout << "Moves are in the format row, col. For example, 1 3 means click the cell in row 1 column 3\n";
 
     vector<pair<int, int>> ans = solve(grid);
     for (pair<int, int> move : ans){
