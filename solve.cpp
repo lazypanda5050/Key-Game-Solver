@@ -60,7 +60,7 @@ vector<pair<int, int>> solve(vector<int> grid){
             }
         }
     }
-    return {};
+    return {{-1, -1}};
 }
 
 int main(){
@@ -89,7 +89,15 @@ int main(){
     cout << "Moves are in the format row, col. For example, 1 3 means click the cell in row 1 column 3\n";
 
     vector<pair<int, int>> ans = solve(grid);
+    if (ans.size() == 0){
+        cout << "No moves required\n";
+        return 0;
+    }
     for (pair<int, int> move : ans){
+        if (move == {-1, -1}){
+            cout << "Not possible\n";
+            return 0;
+        }
         cout << move.first+1 << ' ' << move.second+1 << '\n';
     }
 }
